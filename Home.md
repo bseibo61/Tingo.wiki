@@ -1,8 +1,7 @@
 Welcome to the Tingo wiki!
 
-Our Code is broken up into a few sections. They are:
-
-* [Unity Scripts](https://github.com/bseibo61/Tingo/wiki/Unity-Scripts)
+Our Code is all in Unity Scripts, Which is here:
+[Unity Scripts](https://github.com/bseibo61/Tingo/wiki/Unity-Scripts)
 
 
 
