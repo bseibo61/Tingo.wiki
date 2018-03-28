@@ -31,3 +31,12 @@ Finds the current amount of steps that have been taken in the day using Unity pe
 
 ### Voice Button
 Triggers the voice recording to start, listens to the speech, stops, then uses the event manager to dispatch an event to any observer that's listening.
+
+### Parent Path
+Sets the different paths across the scene that the Tingo will take
+
+### Path Anim
+A testing script for different animations
+
+### Test Speach
+Gets the words that were spoken as a string and parses it, checks for different animations it can do, and preforms the correct animations.
