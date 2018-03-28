@@ -39,4 +39,13 @@ Sets the different paths across the scene that the Tingo will take
 A testing script for different animations
 
 ### Test Speach
-Gets the words that were spoken as a string and parses it, checks for different animations it can do, and preforms the correct animations.
+Gets the words that were spoken as a string and parses it, checks for different animations it can do, and performs the correct animations.
+
+### test Modal
+Overlay panel to be used later for neural network feedback, allows user to tell whether or not the animation used was correct (will be used for later implementation).
+
+### Bring To Front
+Simple script to bring overlay to the front of the scene.
+
+### Modal Panel
+Overlay manager working with test Modal, adds listeners and gets the object needed to overlay the panel.
