@@ -7,4 +7,4 @@ Our Code is broken up into a few sections. They are:
 
 
 
-Go to Team Roles
+Go to [Team Roles](https://github.com/bseibo61/Tingo/wiki/Team-Roles)
