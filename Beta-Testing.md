@@ -28,7 +28,7 @@ The target is to use the app step counter and check the results for the total nu
 ### Expected Outcome
 After following the procedure, the app should have calculated the amount of steps the player has taken and display it on the top of the screen.
 
-## Extra Test Procedures (not counted as the two needed)
+# Extra Test Procedures (not counted as the two needed)
 
 ## 3. Camera Movement
 ### Target
