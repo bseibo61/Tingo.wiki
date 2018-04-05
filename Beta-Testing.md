@@ -1,8 +1,8 @@
 # Use cases
-1. As a player, I will command the tingo by touching the microphone button in the middle of the screen and speak in to the microphone on the phone speak a commands such as jump and move around. After processing the text, the tingo will do as I said.
-2. As a player, I will check the my total step count by clicking the menu button at the bottom left on the screen which will open up a new screen that has my total step count for the day at the top of the screen.
-3. As a player, I will move around the camera by touching and holding the screen and then sliding around in order to move the camera around so I can view different parts of the room.
-4. As a player, I will feed the tingo if the red health bar at the top of the screen is low. If it is low I will click the feed button at the bottom right of the screen to feed the tingo.
+1. As a player, I will command the Tingo by touching the microphone shaped button in the middle of the screen and speak in to the microphone on the phone. I will say the word "jump". After processing the text, the Tingo will jump.
+2. As a player, I will check the my total step count by clicking the button labeled 'Menu' at the bottom left on the screen which will open up a new screen that has my total step count for the day at the top of the screen.
+3. As a player, I will move around the camera by touching and holding the screen and then sliding left and then right to move the camera around so I can view different parts of the room.
+4. As a player, I will feed the Tingo if the red health bar at the top of the screen is low. If it is low I will click the feed button at the bottom right of the screen to feed the Tingo.
 
 
 # Testing procedures
