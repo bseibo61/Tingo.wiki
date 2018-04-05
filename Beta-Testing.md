@@ -2,7 +2,7 @@
 1. As a player, I will command the Tingo by touching the microphone shaped button in the middle of the screen and speak in to the microphone on the phone. I will say the word "jump". After processing the text, the Tingo will jump.
 2. As a player, I will check the my total step count by clicking the button labeled 'Menu' at the bottom left on the screen which will open up a new screen that has my total step count for the day at the top of the screen.
 3. As a player, I will move around the camera by touching and holding the screen and then sliding left and then right to move the camera around so I can view different parts of the room.
-4. As a player, I will feed the Tingo if the red health bar at the top of the screen is low. If it is low I will click the feed button at the bottom right of the screen to feed the Tingo.
+4. As a player, I will feed the Tingo by pressing the berry button in the bottom right corner of the screen. When I click the button, the number of berries displayed on the button will decrease by one and the health in the health bar (the red bar located in the top of the screen) will get longer, and closer to full health.
 
 
 # Testing procedures
@@ -27,3 +27,26 @@ The target is to use the app step counter and check the results for the total nu
 * Take note of the total steps now.
 ### Expected Outcome
 After following the procedure, the app should have calculated the amount of steps the player has taken and display it on the top of the screen.
+
+## 3. Camera Movement
+### Target
+The target is to use the phone touchscreen to move the camera left and right.
+### Testing Procedure
+* Open the app and ensure you are on the main screen, where you can see the Tingo
+* Put your finger on the screen, off of any buttons and drag it to the left side of the screen. This
+should pan the camera right across the room
+* Put your finger on the screen, off of any buttons and drag it to the right side of the screen. This
+should pan the camera left across the room
+### Expected Outcome
+After following the procedure, the camera should pan right across the room, then left across the room.
+
+## 4. Feeding the Tingo
+### Target
+The target is to press the feed Tingo button and increase the Tingo's health
+### Testing Procedure
+Open the app and locate the red health bar at the top middle of the screen and the button listing the number of berries you have.  The health bar should be not completely full and the berries button should be labeled 'XX Berries' where XX is the number of berries you have, which should be greater than zero.
+* Observe the number of berries and the size of the health bar
+* Press the berries button in the bottom right corner of the screen
+* The number of berries should decrease by one and the health bar should get larger
+### Extended Outcome
+After following the procedure, the number of berries on the berry button should decrease and the health on the health bar should increase.
