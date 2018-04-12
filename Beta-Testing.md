@@ -28,27 +28,3 @@ The target is to use the app step counter and check the results for the total nu
 ### Expected Outcome
 After following the procedure, the app should have calculated the amount of steps the player has taken and display it on the top of the screen.
 
-# Extra Test Procedures (not counted as the two needed)
-
-## 3. Camera Movement
-### Target
-The target is to use the phone touchscreen to move the camera left and right.
-### Testing Procedure
-* Open the app and ensure you are on the main screen, where you can see the Tingo
-* Put your finger on the screen, off of any buttons and drag it to the left side of the screen. This
-should pan the camera right across the room
-* Put your finger on the screen, off of any buttons and drag it to the right side of the screen. This
-should pan the camera left across the room
-### Expected Outcome
-After following the procedure, the camera should pan right across the room, then left across the room.
-
-## 4. Feeding the Tingo
-### Target
-The target is to press the feed Tingo button and increase the Tingo's health
-### Testing Procedure
-Open the app and locate the red health bar at the top middle of the screen and the button listing the number of berries you have.  The health bar should be not completely full and the berries button should be labeled 'XX Berries' where XX is the number of berries you have, which should be greater than zero.
-* Observe the number of berries and the size of the health bar
-* Press the berries button in the bottom right corner of the screen
-* The number of berries should decrease by one and the health bar should get larger
-### Extended Outcome
-After following the procedure, the number of berries on the berry button should decrease and the health on the health bar should increase.
