@@ -1,7 +1,7 @@
 # Use cases
 1. As a player, I will command the Tingo by touching the microphone shaped button in the middle of the screen and speak in to the microphone on the phone. I will say the word "jump". After processing the text, the Tingo will jump.
 2. As a player, I will check the my total step count by clicking the button labeled 'Menu' at the bottom left on the screen which will open up a new screen that has my total step count for the day at the top of the screen.
-3. As a player, I will move around the camera by touching and holding the screen and then sliding left and then right to move the camera around so I can view different parts of the room.
+3. As a player, I will move my view by touching and holding the screen and then sliding left and then right to be able to slide across the room and see the left and right sides.
 4. As a player, I will feed the Tingo by pressing the berry button in the bottom right corner of the screen. When I click the button, the number of berries displayed on the button will decrease by one and the health in the health bar (the red bar located in the top of the screen) will get longer, and closer to full health.
 
 
